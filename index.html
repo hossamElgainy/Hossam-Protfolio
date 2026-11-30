@@ -216,7 +216,7 @@
   .proj:hover{transform:translateY(-5px);border-color:var(--line-strong);box-shadow:var(--shadow)}
   .proj.hide{display:none}
   .proj-media{position:relative;aspect-ratio:16/9.5;overflow:hidden;background:var(--surface-2)}
-  .proj-media img{width:100%;height:100%;object-fit:cover;object-position:top center;transition:transform .5s}
+  .proj-media img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:top center;transition:transform .5s}
   .proj:hover .proj-media img{transform:scale(1.05)}
   .proj-media.portrait img{object-position:top center}
   .cat-tag{
@@ -339,8 +339,8 @@
   }
   .modal-cats{display:flex;gap:.45rem;flex-wrap:wrap;margin-bottom:1.1rem}
   .modal-cats span{background:var(--accent-soft);color:var(--accent);font-size:.8rem;font-weight:600;border-radius:999px;padding:.25rem .75rem}
-  .gallery{position:relative;border-radius:16px;overflow:hidden;background:var(--bg-2);border:1px solid var(--line)}
-  .gallery img{width:100%;aspect-ratio:16/9.5;object-fit:cover;object-position:top center}
+  .gallery{position:relative;border-radius:16px;overflow:hidden;background:var(--bg-2);border:1px solid var(--line);aspect-ratio:16/9.5}
+  .gallery img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:top center}
   .gal-btn{
     position:absolute;top:50%;transform:translateY(-50%);width:46px;height:46px;border-radius:50%;border:1px solid rgba(255,255,255,.25);
     background:rgba(8,10,18,.7);color:#fff;font-size:1.25rem;cursor:pointer;display:grid;place-items:center;backdrop-filter:blur(4px);
@@ -350,7 +350,7 @@
   .gal-thumbs{display:flex;gap:.5rem;margin-top:.6rem;flex-wrap:wrap}
   .gal-thumbs button{border:2px solid transparent;border-radius:10px;padding:0;overflow:hidden;width:86px;height:54px;cursor:pointer;background:none;min-height:0}
   .gal-thumbs button.on{border-color:var(--accent)}
-  .gal-thumbs img{width:100%;height:100%;object-fit:cover}
+  .gal-thumbs button{position:relative}.gal-thumbs img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
   .cs{margin-top:1.4rem;display:grid;gap:0}
   .cs-row{display:grid;grid-template-columns:9.5rem 1fr;gap:1rem;padding:.85rem 0;border-top:1px solid var(--line)}
   .cs-row dt{font-weight:700;color:var(--accent);font-size:.94rem}
